@@ -18,7 +18,7 @@ This API allows users to create tasks, assign them to users, and retrieve assign
 
 1. Clone the repository:
    ```sh
-   git clone "https://github.com/RohitSingh-04/task_assinger.git"
+   git clone "https://github.com/Rohiyaa/task_assinger.git"
    ```
 2. Navigate to task_asigner directory
    ```
